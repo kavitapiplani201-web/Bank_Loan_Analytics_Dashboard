@@ -61,10 +61,10 @@ The Overview page provides detailed analysis through:
 
 ## Dashboard Preview
 ### Summary Dashboard
-![Bank Loan Summary Dashboard](Screenshots/Summary_Dashboard.png)
+![Bank Loan Summary Dashboard](Summary_Dashboard.png)
 
 ### Overview Dashboard
-![Bank Loan Overview Dashboard](Screenshots/Overview_Dashboard.png)
+![Bank Loan Overview Dashboard](Overview_Dashboard.png)
 
 ## Skills Demonstrated
 - Data Cleaning and Transformation
