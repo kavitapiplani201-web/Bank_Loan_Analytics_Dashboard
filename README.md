@@ -63,11 +63,11 @@ The Overview page provides detailed analysis through:
 
 ### Summary Dashboard
 
-![Summary Dashboard](https://github.com/kavitapiplani201-web/Bank_Loan_Analytics_Dashboard/blob/main/Summary_Dashboard.png?raw=true)
+![Summary Dashboard](./Summary_Dashboard.png)
 
 ### Overview Dashboard
 
-![Overview Dashboard](https://github.com/kavitapiplani201-web/Bank_Loan_Analytics_Dashboard/blob/main/Overview_Dashboard.png?raw=true)
+![Overview Dashboard](./Overview_Dasboard.png)
 ## Skills Demonstrated
 - Data Cleaning and Transformation
 - KPI Development
