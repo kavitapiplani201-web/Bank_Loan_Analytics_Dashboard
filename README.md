@@ -60,13 +60,14 @@ The Overview page provides detailed analysis through:
 - **Documentation:** Additional project findings.
 
 ## Dashboard Preview
-
 ### Summary Dashboard
 
-![Bank Loan Summary Dashboard](Summary_Dashboard.png)
+![Summary Dashboard](./Summary_Dashboard.png)
 
 ### Overview Dashboard
-![Bank Loan Overview Dashboard](Overview_Dashboard.png)
+
+![Overview Dashboard](./Overview_Dashboard.png)
+
 ## Skills Demonstrated
 - Data Cleaning and Transformation
 - KPI Development
